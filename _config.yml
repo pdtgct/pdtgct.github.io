@@ -1,0 +1,36 @@
+title: pdtgct
+author:
+  name: Pete Tanski
+url: https://pdtgct.github.io
+baseurl: ""
+description: Notes on streaming inference in vLLM and vLLM-Omni.
+
+# Merging a post publishes it, whatever time zone its date was written in.
+future: true
+permalink: /blog/:title/
+
+# Theme, theme version and plugins match the vLLM blog
+# (vllm-project/vllm-project.github.io), so posts can move between the two.
+remote_theme: jekyll/minima@5ce4006d175e6e5278bb63a0aad1a85e3bf2370b
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-gfm-admonitions
+  - jekyll-redirect-from
+
+minima:
+  skin: auto
+  social_links:
+    - title: pdtgct on GitHub
+      icon: github
+      url: https://github.com/pdtgct
+
+header_pages:
+  - index.md
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts
+  - vendor
